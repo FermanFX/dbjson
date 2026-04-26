@@ -1,0 +1,72 @@
+[
+    {
+        "title": "Əli və Nino",
+        "author": "Qurban Səid",
+        "year": 1937,
+        "is_read": false,
+        "genre": "Roman"
+    },
+    {
+        "title": "1984",
+        "author": "George Orwell",
+        "year": 1949,
+        "is_read": false,
+        "genre": "Distopiya"
+    },
+    {
+        "title": "Sapiens",
+        "author": "Yuval Noah Harari",
+        "year": 2011,
+        "is_read": false,
+        "genre": "Tarix"
+    },
+    {
+        "title": "Harry Potter",
+        "author": "J.K. Rowling",
+        "year": 1997,
+        "is_read": false,
+        "genre": "Fantastika"
+    },
+    {
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "year": 1925,
+        "is_read": false,
+        "genre": "Roman"
+    },
+    {
+        "title": "The Hobbit",
+        "author": "J.R.R. Tolkien",
+        "year": 1937,
+        "is_read": false,
+        "genre": "Fantastika"
+    },
+    {
+        "title": "The Catcher in the Rye",
+        "author": "J.D. Salinger",
+        "year": 1951,
+        "is_read": false,
+        "genre": "Roman"
+    },
+    {
+        "title": "The Da Vinci Code",
+        "author": "Dan Brown",
+        "year": 2003,
+        "is_read": false,
+        "genre": "Detektiv"
+    },
+    {
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "year": 1988,
+        "is_read": false,
+        "genre": "Roman"
+    },
+    {
+        "title": "Linear Algebra",
+        "author": "Gilbert Strang",
+        "year": 2003,
+        "is_read": true,
+        "genre": "Elmi"
+    }
+]
